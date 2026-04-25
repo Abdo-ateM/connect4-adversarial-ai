@@ -1,0 +1,350 @@
+ROOT (AI) v=6 a=6 b=1000000000000000000
+  c3 (P) v=6 a=-1000000000000000000 b=6
+    c3 (AI) v=6 a=6 b=1000000000000000000
+      c3 (P) v=2 a=-1000000000000000000 b=2
+        c3 (AI) v=12 a=-1000000000000000000 b=1000000000000000000
+        c2 (AI) v=2 a=-1000000000000000000 b=12
+        c4 (AI) v=2 a=-1000000000000000000 b=2
+        c1 (AI) v=12 a=-1000000000000000000 b=2
+        c5 (AI) v=12 a=-1000000000000000000 b=2
+        c0 (AI) v=12 a=-1000000000000000000 b=2
+        c6 (AI) v=12 a=-1000000000000000000 b=2
+      c2 (P) v=6 a=2 b=6
+        c3 (AI) v=26 a=2 b=1000000000000000000
+        c2 (AI) v=6 a=2 b=26
+        c4 (AI) v=6 a=2 b=6
+        c1 (AI) v=16 a=2 b=6
+        c5 (AI) v=26 a=2 b=6
+        c0 (AI) v=26 a=2 b=6
+        c6 (AI) v=36 a=2 b=6
+      c4 (P) v=6 a=6 b=6
+        c3 (AI) v=26 a=6 b=1000000000000000000
+        c2 (AI) v=6 a=6 b=26
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c1 (P) v=-4 a=6 b=-4
+        c3 (AI) v=16 a=6 b=1000000000000000000
+        c2 (AI) v=-4 a=6 b=16
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c5 (P) v=6 a=6 b=6
+        c3 (AI) v=16 a=6 b=1000000000000000000
+        c2 (AI) v=6 a=6 b=16
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c0 (P) v=6 a=6 b=6
+        c3 (AI) v=6 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c6 (P) v=6 a=6 b=6
+        c3 (AI) v=6 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+    c2 (AI) v=12 a=12 b=6
+      c3 (P) v=12 a=-1000000000000000000 b=6
+        c3 (AI) v=12 a=-1000000000000000000 b=6
+        c2 (AI) v=12 a=-1000000000000000000 b=6
+        c4 (AI) v=22 a=-1000000000000000000 b=6
+        c1 (AI) v=22 a=-1000000000000000000 b=6
+        c5 (AI) v=22 a=-1000000000000000000 b=6
+        c0 (AI) v=22 a=-1000000000000000000 b=6
+        c6 (AI) v=22 a=-1000000000000000000 b=6
+      c2 (P) [PRUNED]
+      c4 (P) [PRUNED]
+      c1 (P) [PRUNED]
+      c5 (P) [PRUNED]
+      c0 (P) [PRUNED]
+      c6 (P) [PRUNED]
+    c4 (AI) v=12 a=12 b=6
+      c3 (P) v=12 a=-1000000000000000000 b=6
+        c3 (AI) v=12 a=-1000000000000000000 b=6
+        c2 (AI) v=22 a=-1000000000000000000 b=6
+        c4 (AI) v=12 a=-1000000000000000000 b=6
+        c1 (AI) v=22 a=-1000000000000000000 b=6
+        c5 (AI) v=22 a=-1000000000000000000 b=6
+        c0 (AI) v=22 a=-1000000000000000000 b=6
+        c6 (AI) v=22 a=-1000000000000000000 b=6
+      c2 (P) [PRUNED]
+      c4 (P) [PRUNED]
+      c1 (P) [PRUNED]
+      c5 (P) [PRUNED]
+      c0 (P) [PRUNED]
+      c6 (P) [PRUNED]
+    c1 (AI) v=6 a=6 b=6
+      c3 (P) v=2 a=-1000000000000000000 b=2
+        c3 (AI) v=2 a=-1000000000000000000 b=6
+        c2 (AI) v=22 a=-1000000000000000000 b=2
+        c4 (AI) v=22 a=-1000000000000000000 b=2
+        c1 (AI) v=12 a=-1000000000000000000 b=2
+        c5 (AI) v=22 a=-1000000000000000000 b=2
+        c0 (AI) v=22 a=-1000000000000000000 b=2
+        c6 (AI) v=22 a=-1000000000000000000 b=2
+      c2 (P) v=6 a=2 b=6
+        c3 (AI) v=16 a=2 b=6
+        c2 (AI) v=6 a=2 b=6
+        c4 (AI) v=6 a=2 b=6
+        c1 (AI) v=6 a=2 b=6
+        c5 (AI) v=6 a=2 b=6
+        c0 (AI) v=16 a=2 b=6
+        c6 (AI) v=16 a=2 b=6
+      c4 (P) [PRUNED]
+      c1 (P) [PRUNED]
+      c5 (P) [PRUNED]
+      c0 (P) [PRUNED]
+      c6 (P) [PRUNED]
+    c5 (AI) v=6 a=6 b=6
+      c3 (P) v=2 a=-1000000000000000000 b=2
+        c3 (AI) v=2 a=-1000000000000000000 b=6
+        c2 (AI) v=22 a=-1000000000000000000 b=2
+        c4 (AI) v=22 a=-1000000000000000000 b=2
+        c1 (AI) v=22 a=-1000000000000000000 b=2
+        c5 (AI) v=12 a=-1000000000000000000 b=2
+        c0 (AI) v=22 a=-1000000000000000000 b=2
+        c6 (AI) v=22 a=-1000000000000000000 b=2
+      c2 (P) v=6 a=2 b=6
+        c3 (AI) v=26 a=2 b=6
+        c2 (AI) v=26 a=2 b=6
+        c4 (AI) v=16 a=2 b=6
+        c1 (AI) v=6 a=2 b=6
+        c5 (AI) v=16 a=2 b=6
+        c0 (AI) v=16 a=2 b=6
+        c6 (AI) v=26 a=2 b=6
+      c4 (P) [PRUNED]
+      c1 (P) [PRUNED]
+      c5 (P) [PRUNED]
+      c0 (P) [PRUNED]
+      c6 (P) [PRUNED]
+    c0 (AI) v=12 a=12 b=6
+      c3 (P) v=12 a=-1000000000000000000 b=6
+        c3 (AI) v=12 a=-1000000000000000000 b=6
+        c2 (AI) v=22 a=-1000000000000000000 b=6
+        c4 (AI) v=22 a=-1000000000000000000 b=6
+        c1 (AI) v=22 a=-1000000000000000000 b=6
+        c5 (AI) v=22 a=-1000000000000000000 b=6
+        c0 (AI) v=12 a=-1000000000000000000 b=6
+        c6 (AI) v=22 a=-1000000000000000000 b=6
+      c2 (P) [PRUNED]
+      c4 (P) [PRUNED]
+      c1 (P) [PRUNED]
+      c5 (P) [PRUNED]
+      c0 (P) [PRUNED]
+      c6 (P) [PRUNED]
+    c6 (AI) v=12 a=12 b=6
+      c3 (P) v=12 a=-1000000000000000000 b=6
+        c3 (AI) v=12 a=-1000000000000000000 b=6
+        c2 (AI) v=22 a=-1000000000000000000 b=6
+        c4 (AI) v=22 a=-1000000000000000000 b=6
+        c1 (AI) v=22 a=-1000000000000000000 b=6
+        c5 (AI) v=22 a=-1000000000000000000 b=6
+        c0 (AI) v=22 a=-1000000000000000000 b=6
+        c6 (AI) v=12 a=-1000000000000000000 b=6
+      c2 (P) [PRUNED]
+      c4 (P) [PRUNED]
+      c1 (P) [PRUNED]
+      c5 (P) [PRUNED]
+      c0 (P) [PRUNED]
+      c6 (P) [PRUNED]
+  c2 (P) v=6 a=6 b=6
+    c3 (AI) v=6 a=6 b=1000000000000000000
+      c3 (P) v=6 a=6 b=6
+        c3 (AI) v=16 a=6 b=1000000000000000000
+        c2 (AI) v=6 a=6 b=16
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c2 (P) v=0 a=6 b=0
+        c3 (AI) v=0 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c4 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c1 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c5 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c0 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c6 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+    c2 (AI) [PRUNED]
+    c4 (AI) [PRUNED]
+    c1 (AI) [PRUNED]
+    c5 (AI) [PRUNED]
+    c0 (AI) [PRUNED]
+    c6 (AI) [PRUNED]
+  c4 (P) v=6 a=6 b=6
+    c3 (AI) v=6 a=6 b=1000000000000000000
+      c3 (P) v=6 a=6 b=6
+        c3 (AI) v=16 a=6 b=1000000000000000000
+        c2 (AI) v=6 a=6 b=16
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c2 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c4 (P) v=0 a=6 b=0
+        c3 (AI) v=0 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c1 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c5 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c0 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c6 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+    c2 (AI) [PRUNED]
+    c4 (AI) [PRUNED]
+    c1 (AI) [PRUNED]
+    c5 (AI) [PRUNED]
+    c0 (AI) [PRUNED]
+    c6 (AI) [PRUNED]
+  c1 (P) v=6 a=6 b=6
+    c3 (AI) v=6 a=6 b=1000000000000000000
+      c3 (P) v=6 a=6 b=6
+        c3 (AI) v=6 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c2 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c4 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c1 (P) v=0 a=6 b=0
+        c3 (AI) v=0 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c5 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c0 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+      c6 (P) v=-10 a=6 b=-10
+        c3 (AI) v=-10 a=6 b=1000000000000000000
+        c2 (AI) [PRUNED]
+        c4 (AI) [PRUNED]
+        c1 (AI) [PRUNED]
+        c5 (AI) [PRUNED]
+        c0 (AI) [PRUNED]
+        c6 (AI) [PRUNED]
+    c2 (AI) [PRUNED]
